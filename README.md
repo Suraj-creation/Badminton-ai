@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Badminton VisionAI — project visual" width="156">
+  <img src="docs/readme/project-art.webp" alt="Shuttlecock trajectory crossing a court replay frame" width="220">
 </p>
 
 <h1 align="center">Badminton VisionAI</h1>
